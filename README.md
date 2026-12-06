@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aum-22007/DSA-repo/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
 | [0918-maximum-sum-circular-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/aum-22007/DSA-repo/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/aum-22007/DSA-repo/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/aum-22007/DSA-repo/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
 ## Two Pointers
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/aum-22007/DSA-repo/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/aum-22007/DSA-repo/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Divide and Conquer
 |  |
@@ -57,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/aum-22007/DSA-repo/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/aum-22007/DSA-repo/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
 ## Counting
 |  |
@@ -98,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/aum-22007/DSA-repo/tree/master/0002-add-two-numbers) |
 | [0069-sqrtx](https://github.com/aum-22007/DSA-repo/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -133,4 +138,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/aum-22007/DSA-repo/tree/master/0278-first-bad-version) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
