@@ -172,4 +172,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
