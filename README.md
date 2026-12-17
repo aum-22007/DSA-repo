@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
+| [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
@@ -184,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+## Greedy
+|  |
+| ------- |
+| [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
