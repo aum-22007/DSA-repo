@@ -1,19 +1,18 @@
 class Solution {
 public:
     double extremumRatioSum(vector<int>& nums) {
-        double r = 0.0;
-        int n = nums.size();
-        for(int i=0; i<nums.size(); i++){
-            int k = i;
-            while(k!=n){
-                int mx = *max_element(nums.begin()+i, nums.begin()+k+1);
-                int mn = *min_element(nums.begin()+i, nums.begin()+k+1);
-
-                r += (double)mx/mn;
-                k++;
+        int n=nums.size();
+        double ans=0;
+        for(int i=0;i<n;i++){
+            int mx=nums[i];
+            int mn=nums[i];
+            for(int j=i;j<n;j++){
+                mx=max(mx,nums[j]);
+                mn=min(mn,nums[j]);
+                ans=ans+(double)mx/mn;
             }
         }
-        return r;
+        return ans;
     }
 };
 const size_t BUFFER_SIZE = 0x6fafffff; 
