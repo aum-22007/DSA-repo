@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/aum-22007/DSA-repo/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/aum-22007/DSA-repo/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/aum-22007/DSA-repo/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aum-22007/DSA-repo/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
+| [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aum-22007/DSA-repo/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Divide and Conquer
@@ -68,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/aum-22007/DSA-repo/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
 ## Counting
