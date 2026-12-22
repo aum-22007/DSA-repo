@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0918-maximum-sum-circular-subarray) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Binary Search
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Hash Table
 |  |
 | ------- |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
 ## Counting
 |  |
 | ------- |
@@ -200,4 +203,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
+| [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
 <!---LeetCode Topics End-->
