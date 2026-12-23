@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/aum-22007/DSA-repo/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/aum-22007/DSA-repo/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/aum-22007/DSA-repo/tree/master/0035-search-insert-position) |
+| [0055-jump-game](https://github.com/aum-22007/DSA-repo/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/aum-22007/DSA-repo/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/aum-22007/DSA-repo/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/aum-22007/DSA-repo/tree/master/0088-merge-sorted-array) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/aum-22007/DSA-repo/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aum-22007/DSA-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0918-maximum-sum-circular-subarray) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/aum-22007/DSA-repo/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
