@@ -209,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/aum-22007/DSA-repo/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
