@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
+| [0485-max-consecutive-ones](https://github.com/aum-22007/DSA-repo/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/aum-22007/DSA-repo/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/aum-22007/DSA-repo/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
