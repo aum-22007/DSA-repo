@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/aum-22007/DSA-repo/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3842-toggle-light-bulbs](https://github.com/aum-22007/DSA-repo/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/aum-22007/DSA-repo/tree/master/0912-sort-an-array) |
 | [1051-height-checker](https://github.com/aum-22007/DSA-repo/tree/master/1051-height-checker) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [3842-toggle-light-bulbs](https://github.com/aum-22007/DSA-repo/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
@@ -226,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/aum-22007/DSA-repo/tree/master/0672-bulb-switcher-ii) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/aum-22007/DSA-repo/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
