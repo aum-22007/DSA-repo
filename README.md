@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/aum-22007/DSA-repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/aum-22007/DSA-repo/tree/master/0485-max-consecutive-ones) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/aum-22007/DSA-repo/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/aum-22007/DSA-repo/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/aum-22007/DSA-repo/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/aum-22007/DSA-repo/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/aum-22007/DSA-repo/tree/master/0455-assign-cookies) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/aum-22007/DSA-repo/tree/master/2410-maximum-matching-of-players-with-trainers) |
