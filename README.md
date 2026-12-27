@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/aum-22007/DSA-repo/tree/master/0672-bulb-switcher-ii) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
+| [3894-traffic-signal-color](https://github.com/aum-22007/DSA-repo/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -203,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+| [3894-traffic-signal-color](https://github.com/aum-22007/DSA-repo/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -236,4 +238,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/aum-22007/DSA-repo/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/aum-22007/DSA-repo/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
