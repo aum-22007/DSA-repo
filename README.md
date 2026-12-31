@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/aum-22007/DSA-repo/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/aum-22007/DSA-repo/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/aum-22007/DSA-repo/tree/master/0152-maximum-product-subarray) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0022-generate-parentheses) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aum-22007/DSA-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/aum-22007/DSA-repo/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
+| [0022-generate-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0022-generate-parentheses) |
 ## Greedy
 |  |
 | ------- |
@@ -265,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/aum-22007/DSA-repo/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Backtracking
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
