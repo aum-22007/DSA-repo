@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/aum-22007/DSA-repo/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/aum-22007/DSA-repo/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aum-22007/DSA-repo/tree/master/0349-intersection-of-two-arrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aum-22007/DSA-repo/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aum-22007/DSA-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2965-find-missing-and-repeated-values](https://github.com/aum-22007/DSA-repo/tree/master/2965-find-missing-and-repeated-values) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/aum-22007/DSA-repo/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/aum-22007/DSA-repo/tree/master/0022-generate-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aum-22007/DSA-repo/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aum-22007/DSA-repo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/aum-22007/DSA-repo/tree/master/3894-traffic-signal-color) |
 ## Stack
